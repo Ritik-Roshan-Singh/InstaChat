@@ -12,6 +12,7 @@ export const styles = StyleSheet.create({
         borderRadius: 14,
         alignItems: "center",
         justifyContent: "center",
+        overflow: "hidden",
     },
     appName: { fontSize: 22, fontWeight: "500", color: Colors.onSurface, letterSpacing: -0.5 },
     heading: { fontSize: 30, fontWeight: "500", color: Colors.onSurface, letterSpacing: -0.5, marginBottom: 6 },
